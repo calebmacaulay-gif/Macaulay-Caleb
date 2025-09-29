@@ -1,0 +1,235 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 100%;
+    min-height: 100vh;
+}
+header {
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    display: flex;
+    color: rgba(14, 2, 2, 0.664);
+    justify-content: space-between;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    align-items: center;
+}
+header u {
+    width: 15px;
+    height: 15px;
+    background-color: aqua;
+    border-radius: 50%;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+header .top {
+    display: flex;
+}
+header p {
+    margin-left: 25px;
+}
+header nav ul li {
+    display: inline;
+    margin-right: 20px;
+
+}
+header nav ul li a {
+    color: rgba(14, 2, 2, 0.664);
+    text-decoration: none;
+}
+main .hero {
+    width: 100%;
+    height: 400px;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    margin-right: 50px;
+    margin-bottom: -50px;
+}
+.hero .profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    object-position: top center;
+}
+.text h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 10px;
+    font-size: 3rem;
+}
+.text h4 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    
+}
+.text span {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 0.9rem;
+
+}
+section {
+    display: flex;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2rem;
+}
+.small {
+    margin-left: 250px;
+}
+.small div {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: black;
+    margin-left: 30px;
+}
+.small .part1 {
+    background-color: rgb(85, 185, 27);
+    border: 1px solid black;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.small .part2 {
+    background-color: orange;
+    border: 1px solid black;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.small .part3 {
+    background-color: rgb(26, 196, 196);
+    border: 1px solid black;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.small .part4 {
+    background-color: rgb(97, 95, 95);
+    border: 1px solid black;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content {
+    width: 100%;
+    height: 600px;
+    background-color: rgb(26, 92, 153);
+    margin-top: 10px;
+}
+.board {
+    width: 90%;
+    height: 500px;
+    background-color: antiquewhite;
+    margin-top: 80px;
+}
+.top nav ul li {
+    display: inline;
+} 
+ .top {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+ }
+.board nav ul li a {
+    color: black;
+    text-decoration: none;
+    margin-right: 30px;
+}
+.photo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.photo div {
+    width: 30%;
+    height: 140px;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+.photo div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+footer {
+    width: 100%;
+    height: 330px;
+    color: rgb(255, 255, 255);
+}
+footer p {
+    margin-left: 20px;
+}
+.up {
+    width: 100%;
+    height: 15%;
+    background-color: rgb(44, 8, 121);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+.icons div {
+    display: inline;
+    margin-right: 30px;
+}
+.write {
+    width: 100%;
+    height:230px;
+    background-color: rgb(1, 1, 22);
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.0rem;
+}
+.write div ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.links {
+    list-style-type: none;
+}
+.last {
+    display: flex;
+    flex-direction: column;
+}
+.write h4 {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.write span {
+    margin-bottom: 10px;
+}
+.write div p {
+    margin-bottom: 10px;
+}
+.oga {
+    margin-left: 20px;
+}
+.end {
+    width: 100%;
+    height: 70px;
+    background-color: rgb(4, 1, 17);
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+
